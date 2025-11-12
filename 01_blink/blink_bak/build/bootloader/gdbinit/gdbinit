@@ -1,0 +1,2 @@
+source C:/Users/CYX/esp32-idf-learning/01_blink/blink_bak/build/bootloader/gdbinit/symbols
+source C:/Users/CYX/esp32-idf-learning/01_blink/blink_bak/build/bootloader/gdbinit/connect
